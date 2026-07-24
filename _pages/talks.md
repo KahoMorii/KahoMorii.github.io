@@ -19,6 +19,14 @@ redirect_from:
  -->
  
 ## International Conferences and Workshops:   
+**(12)** <br> **"Prestelar CMF and Core Growth Revealed in ASHES High-mass Clump"** <br> 
+        **Kaho Morii** (oral) <br>
+        [CMF2IMF - THE ORIGIN OF THE STELLAR INITIAL MASS FUNCTION](https://www.eso.org/sci/meetings/2026/CMF2IMF.html) (June 9, 2026, at ESO, Germany)
+
+**(11)** <br> **"Observational Constraints on the Initial Conditions of High-mass Star Formation: A Statistical Study of Cores in Infrared Dark Clouds"** <br> 
+        **Kaho Morii** (oral) <br>
+        [AAS 247th meeting](https://aas.org/meetings/aas247) (January 6, 2026, at Phoenix, United States)
+        
 **(10)** invited <br> **"Probing the Origin of Dense Cores in High-Mass Star-Forming Regions through Early-Stage Fragmentation"** <br> 
         **Kaho Morii** (oral) <br>
         [Stellar Origins 2025](https://stellarorigins2025.univie.ac.at/) (September 15-19, 2025, at University of Vienna, Austria)
@@ -64,9 +72,11 @@ redirect_from:
         [Protostars and Planets VII](http://ppvii.org/) (April 10-15, 2023, at Kyoto International Conference Center, Kyoto, Japan)
 
 ## Invited Seminar Talks:   
-
+**"ALMA-IMF internal meeting"** (online, April, 2026) <br>
+**"RMS Seminar"** at CfA (February, 2026) <br>
 **"DAO Astronomy Colloquium"** at Herzberg Institute of Astrophysics (October, 2025) <br>
 **"Galaxy Evolution Community Knowledge-sharing Opportunity (GECKO) Seminar"** (online, October, 2025) <br>
+**"2025 Northeast Star and Planet Formation Meeting"** at Yale University (August, 2025) <br>
 **"Early Phase and Initial Conditions of Galactic Massive Star Formation"** at KIAA-PKU (online, July, 2024) <br>
 **"PSF coffee"** at Max Planck Institute for Astronomy (March, 2024) <br>
 **"MPE-CAS journal club"** at Max-Planck-Institut für extraterrestrische Physik (March, 2024) <br>
