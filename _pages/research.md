@@ -11,7 +11,9 @@ My research topics include characterizing the evolutionary stages of cores using
 
 This work is part of the ALMA Survey of 70 μm Dark High-mass Clumps in Early Stages (ASHES) project. 
 
-I also recently led the Global and Local Infall in the ASHES Sample (GLASHES) project, which investigates gas dynamics around cores. 
+I recently led the Global and Local Infall in the ASHES Sample (GLASHES) project, which investigates gas dynamics around cores. 
+
+My Ph.D. thesis was published as a series of Springer theses in 2026 [Link](https://link.springer.com/book/10.1007/978-981-95-8303-4). 
 
 The following is from the press release about one of the ASHES results. 
 
