@@ -13,9 +13,16 @@ The full list of publications is available on <u><a href="https://scholar.google
 {% include base_path %} -->
 
 ## First author refereed publications
+**(8)** ["Global and Local Infall in the ASHES Sample (GLASHES). III. Physical Parameters of Contracting Motion onto Dense Cores in 70 μm Dark Massive Clumps" ](https://iopscience.iop.org/article/10.3847/1538-4357/aeb4ae)
+<br>
+**Morii, K.**, Sanhueza, P., Zhang, Q., Myers, P. C., Jackson, M. J., and Yoshida, F. 
+<br>
+2026, The Astrophysical Journal, 1012, 37
+<br />
+
 **(7)** ["Global and Local Infall in the ASHES Sample (GLASHES). II. Asymmetric Line Profiles around Dense Cores in 70 μm Dark Massive Clumps" ](https://ui.adsabs.harvard.edu/abs/2026ApJ..1004..207M/abstract)
 <br>
-**Morii, K.**, Sanhueza, P., Zhang, Q., James M. Jackson
+**Morii, K.**, Sanhueza, P., Zhang, Q., Jackson, M. J.
 <br>
 2026, The Astrophysical Journal, 1004, 207
 <br />
